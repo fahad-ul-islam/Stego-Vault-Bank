@@ -313,21 +313,20 @@ Use standard AES and SHA-256, keep the master key outside the program, and add a
  
 <table>
   <tr>
-    <td align="center">
-      <a href="https://github.com/Moazamuddin12">
-        <img src="https://github.com/Moazamuddin12.png" width="100" alt="Moazamuddin"/><br/>
-        <b>Moazamuddin</b>
-      </a><br/>
-      <br/><b>🎖️ Project Leader</b><br/>
-      <sub>GUI · Workflows · File Handling · Demo</sub>
-    </td>
+    
     <td align="center">
       <a href="https://github.com/fahad-ul-islam">
         <img src="https://github.com/fahad-ul-islam.png" width="100" alt="Fahad ul Islam"/><br/>
         <b>Fahad ul Islam</b>
       </a><br/>
-      <br/><b>🤝 Project Partner</b><br/>
       <sub>Cryptography · Steganography · File Handling</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Moazamuddin12">
+        <img src="https://github.com/Moazamuddin12.png" width="100" alt="Moazamuddin"/><br/>
+        <b>Moazamuddin</b>
+      </a><br/>
+      <sub>GUI · Workflows · File Handling · Demo</sub>
     </td>
   </tr>
 </table>
